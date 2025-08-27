@@ -1,7 +1,6 @@
 ## Number of stars rating
 
-
-![CI](https://github.com/NMYurchenko-max/ra-prop-rating/actions/workflows/web.yml/badge.svg)
+![CI](https://github.com/NMYurchenko-max/ra-props-rating/actions/workflows/web.yml/badge.svg)
 
 [deploy](https://nmyurchenko-max.github.io/ra-props-rating/)
 
